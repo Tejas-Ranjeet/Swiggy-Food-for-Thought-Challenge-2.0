@@ -234,6 +234,36 @@ export function LoginDrawer({ open, onClose, onAuthSuccess }: LoginDrawerProps) 
             </Link>
           </p>
         </form>
+
+        <div className="my-7 flex items-center gap-3">
+          <div className="h-px flex-1 bg-[#e9e9eb]" />
+          <span className="text-[11px] font-bold uppercase tracking-wider text-[#93959f]">
+            or connect live account
+          </span>
+          <div className="h-px flex-1 bg-[#e9e9eb]" />
+        </div>
+
+        <div className="rounded-xl border border-[#e9e9eb] bg-[#f8f8fa] p-4">
+          <div className="flex items-start justify-between gap-3">
+            <div>
+              <p className="text-[14px] font-bold text-[#02060c]">
+                Sign in with Swiggy (Live MCP)
+              </p>
+              <p className="mt-1 text-[12px] leading-relaxed text-[#686b78]">
+                Verify your registered mobile number and OTP on Swiggy&apos;s official OAuth page to unlock live addresses, restaurants, and menus.
+              </p>
+            </div>
+            <span className="shrink-0 rounded-full bg-[#eaf8f2] px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-[#1ba672]">
+              OAuth 2.1
+            </span>
+          </div>
+          <a
+            href="/api/campus/mcp/oauth/start"
+            className="mt-3.5 flex h-[46px] w-full items-center justify-center rounded-lg border border-[#1ba672] bg-white text-[13px] font-bold text-[#1ba672] hover:bg-[#eaf8f2] transition-colors"
+          >
+            Continue with Swiggy Mobile OTP →
+          </a>
+        </div>
       </div>
     </div>
   );
