@@ -1,164 +1,102 @@
-<div align="center">
+# Swiggy Campus: MealLoop
 
-# AI Website Cloner Template
+**Affordable meals. Smarter campus drops. Better food decisions.**
 
-### Clone any website with one command
-
-Give your AI coding agent a URL and watch it recreate the website as a clean Next.js app.
-
-**Best results with [Claude Code](https://docs.anthropic.com/en/docs/claude-code) + Opus 5.5. Also supports Codex, Cursor, and OpenCode.**
-
-[![Use this template](https://img.shields.io/badge/Use_this_template-Create_your_copy-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JCodesMore/ai-website-cloner-template/generate) [![Discord](https://img.shields.io/badge/Join_the_community-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/hrTSX5yTpB)
-
-[Quick Start](#quick-start) · [Watch Demo](#demo) · [Supported Platforms](#supported-platforms)
-
-<a href="https://github.com/JCodesMore/ai-website-cloner-template/blob/master/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT License" /></a> <a href="https://github.com/JCodesMore/ai-website-cloner-template"><img src="https://img.shields.io/github/stars/JCodesMore/ai-website-cloner-template?style=flat" alt="Stars" /></a> <img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/JCodesMore/ai-website-cloner-template/badges/token-badge.json" alt="tokens" />
-
-  <a href="https://trendshift.io/repositories/24302?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-24302" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/24302" alt="JCodesMore%2Fai-website-cloner-template | Trendshift" width="250" height="55" /></a> <a href="https://www.star-history.com/jcodesmore/ai-website-cloner-template/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/badge?repo=JCodesMore/ai-website-cloner-template&amp;theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/badge?repo=JCodesMore/ai-website-cloner-template" /><img alt="Star History Global Rank" src="https://api.star-history.com/badge?repo=JCodesMore/ai-website-cloner-template" width="216" height="55" /></picture></a>
-
-<br />
-<sub><strong>SPONSORED BY</strong></sub>
-<br /><br />
-<a href="https://www.swiftproxy.net/?ref=JCodesMore"><img src="docs/assets/sponsors/swiftproxy-banner.webp" alt="Swiftproxy residential proxies for inspecting websites from 195+ locations" width="680" /></a>
-<br />
-<sub>Inspect and compare websites from any region with rotating or static residential IPs in 195+ locations, over HTTP(S) and SOCKS5. Free testing, plus 10% off with code <code>PROXY90</code>. <a href="https://www.swiftproxy.net/?ref=JCodesMore">Try&nbsp;Swiftproxy&nbsp;→</a></sub>
-
-</div>
+Built for the **Swiggy Food for Thought Challenge 2.0**, **Swiggy Campus: MealLoop** is a campus-specific food coordination and intelligence layer on top of Swiggy's ecosystem — connecting budget-aware meal discovery, scheduled hostel delivery windows, shared group ordering with item-wise bill splitting, and verified student dish feedback.
 
 ---
 
-## Demo
+## The Problem
 
-[![Watch the demo](docs/design-references/comparison.png)](https://youtu.be/O669pVZ_qr0)
+College students make disconnected decisions around affordability, hostel mess schedules, group coordination, and campus-gate delivery timing.
 
-> Click the image above to watch the full demo on YouTube.
+Key insights from our primary **57-student campus survey**:
+- **75.4%** are hostel residents navigating mess schedules and gate restrictions
+- **56.1%** spend up to **₹150** per meal and face sticker shock from fees on small orders (**17.5%**)
+- **29.8%** breakfast & **28.1%** late-night demand when hostel mess is closed or skipped
+- **24.6%** want shared group carts with transparent item-wise bill splitting
+- **21.1%** specifically request verified dish-level student reviews & portion sufficiency
+- **73.7%** expressed interest in a dedicated student-focused campus experience
 
-## Quick Start
+---
 
-### 1. Set up your project
+## The Solution: MealLoop
 
-**Recommended: ask your agent.** Paste this into Codex, Claude Code, or your coding agent:
+MealLoop orchestrates campus demand, timing, hostel drop points, and cost sharing into one end-to-end journey:
 
-```text
-Set up https://github.com/JCodesMore/ai-website-cloner-template
-as a standalone project in a new folder on my computer.
-Ask me where to put it. Clone the repository, remove its origin remote,
-install dependencies, and run npm run check. Leave it ready for me
-to clone a website.
-```
+**Discover → Join a Meal Window → Pay Your Share → Collect at Gate → Rate Dish**
 
-**Or create your own GitHub repository:**
+### Four Core Pillars
 
-[![Use this template](https://img.shields.io/badge/Use_this_template-Create_your_copy-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JCodesMore/ai-website-cloner-template/generate)
+1. **Affordable Meal Intelligence**
+   - Upfront all-inclusive payable price (base menu price + taxes, fees, and coupons)
+   - Natural-language AI Meal Finder (e.g., *"filling dinner under ₹150 before my study session"*)
+   - Monthly campus food spend tracking and Swiggy Student Rewards integration
+2. **Campus Demand Pooling**
+   - Four daily **Campus Meal Windows** (*Breakfast*, *Lunch Break*, *Evening*, *Late Night*) with live cutoff countdowns
+   - Tiered delivery fee drops (`₹30 → ₹15 → ₹0`) as more students join the window
+   - Shared group rooms (`/campus/group`) tied to a window's cutoff and drop gate, with item-wise splitting and proportional GST
+3. **Campus-Aware Fulfilment**
+   - College, hostel block, and allowed drop-gate mapping (plus nearby landmark drops for PG/day scholars)
+   - Mess-Off & Exam Night modes, Cold-Food Guard, late-night safety options, and realistic ETA windows
+   - Live stage tracking (`Placed → Preparing → Dispatched → Arrived at Gate → Collect Now → Collected`) with pickup codes
+4. **Campus Food Trust**
+   - Dish-level student reviews, portion sufficiency verdicts, and packaging feedback
+   - Post-delivery photo/portion rating loop that immediately updates discovery cards
+   - Policy-verified AI Order Resolution (`/campus/resolve`) with human escalation
 
-Give it a name and click **Create repository**. Then give your agent the new repository's link and ask it to clone it onto your computer, install dependencies, and run `npm run check`.
+---
 
-### 2. Clone a website
+## Live Swiggy MCP Integration
 
-Open the project in your agent with browser access enabled. In Claude Code or Cursor, run:
+MealLoop integrates directly with Swiggy's hosted **Food MCP** server (`https://mcp.swiggy.com/food`) using **OAuth 2.1 + PKCE** and Streamable HTTP (`Mcp-Session-Id`):
+- Dynamic tool discovery via `tools/list` (`20` live Food tools)
+- Live saved delivery addresses, nearby restaurant discovery, and real menu/price retrieval
+- Clear separation between **Live Swiggy MCP** responses and **Illustrative data** (campus reviews, pooled window counts, pilot KPIs, and partner/rider dashboards)
 
-```text
-/clone-website https://example.com
-```
+---
 
-Replace the URL with the website you want to recreate. Once it's built, ask your agent for any changes you want.
+## Key Application Routes
 
-## Supported Platforms
+| Route | Purpose |
+| :--- | :--- |
+| `/` | Swiggy storefront with Campus entry, All-Inclusive Price toggle, and main navigation |
+| `/campus` | **MealLoop Command Centre** — Onboarding, Campus Meal Windows, AI Meal Finder, Tracking, Feedback, Rider & Pilot KPI views |
+| `/campus/group` | Shared group cart tied to a Meal Window with room codes & item-wise bill splitting |
+| `/campus/partner-dashboard` | Restaurant partner view — pre-cutoff committed orders, prep load, and demand forecaster |
+| `/campus/resolve` | Policy-backed order issue resolution with evidence checks & human escalation |
+| `/restaurants`, `/dineout`, `/instamart`, `/orders`, `/support` | Integrated Swiggy ecosystem pages |
 
-| Agent                                                         | Status                     |
-| ------------------------------------------------------------- | -------------------------- |
-| [Claude Code](https://docs.anthropic.com/en/docs/claude-code) | **Recommended** — Opus 5.5 |
-| [Codex CLI](https://github.com/openai/codex)                  | Supported                  |
-| [OpenCode](https://opencode.ai/)                              | Supported                  |
-| [Cursor](https://cursor.com/)                                 | Supported                  |
-
-## Prerequisites
-
-- [Node.js](https://nodejs.org/) 24+
-- An AI coding agent (see [Supported Platforms](#supported-platforms))
+---
 
 ## Tech Stack
 
-- **Next.js 16** — App Router, React 19, TypeScript strict
-- **shadcn/ui** — Base UI primitives + Tailwind CSS v4
-- **Tailwind CSS v4** — oklch design tokens
-- **Lucide React** — default icons (replaced by extracted SVGs during cloning)
+- **Framework:** Next.js 16 (App Router, React 19, TypeScript)
+- **Styling:** Tailwind CSS v4, shadcn/ui, Lucide React
+- **Protocol & Auth:** Model Context Protocol (MCP) Streamable HTTP, OAuth 2.1 + PKCE
+- **Presentation:** [Swiggy_Campus_MealLoop_Pitch_Deck.pptx](docs/Swiggy_Campus_MealLoop_Pitch_Deck.pptx)
 
-## How It Works
+---
 
-The `/clone-website` skill follows four steps:
+## Getting Started
 
-1. **Map** — map source URLs to local routes and preserve existing work.
-2. **Observe** — inspect desktop/mobile pages, extract real assets and fonts, and exercise alternate states.
-3. **Build** — implement editable components and working interactions; delegate independent sections when useful.
-4. **Compare** — review source and local pages at matched sizes/states, repair visible differences, and run the production check.
+1. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-Framer pages and animated sites have focused inspection guidance for responsive variants, media, sticky scenes, and scroll/time-driven motion. Direct HTTP or asset tools handle extraction where practical; browser comparisons establish appearance and behavior. Deliverables include route mappings, run instructions, comparison screenshots, and any remaining gaps.
+2. **Configure environment variables** (optional, for live Swiggy MCP OAuth; copy `.env.example` to `.env.local` if needed)
+   ```bash
+   cp .env.example .env.local
+   ```
 
-## Use Cases
+3. **Run the development server**
+   ```bash
+   npm run dev
+   ```
+   Open [http://localhost:3000/campus](http://localhost:3000/campus) to explore the Swiggy Campus MealLoop experience.
 
-- **Platform migration** — rebuild a site you own from WordPress/Webflow/Squarespace into a modern Next.js codebase
-- **Lost source code** — your site is live but the repo is gone, the developer left, or the stack is legacy. Get the code back in a modern format
-- **Learning** — deconstruct how production sites achieve specific layouts, animations, and responsive behavior by working with real code
-
-## Not Intended For
-
-- **Phishing or impersonation** — this project must not be used for deceptive purposes, impersonation, or any activity that breaks the law.
-- **Passing off someone's design as your own** — logos, brand assets, and original copy belong to their owners.
-- **Violating terms of service** — some sites explicitly prohibit scraping or reproduction. Check first.
-
-## Project Structure
-
-```
-src/
-  app/              # Next.js routes
-  components/       # React components
-    ui/             # shadcn/ui primitives
-    sites/<site>/   # Source-specific components and extracted SVGs
-  lib/utils.ts      # cn() utility
-  types/            # TypeScript interfaces
-  hooks/            # Custom React hooks
-public/
-  sites/<site>/     # Source-specific images, fonts, videos, and other assets
-docs/
-  research/<site>/  # Page brief, asset map, and inspection evidence
-  design-references/ # Screenshots
-.agents/skills/
-  clone-website/    # Canonical skill and inspection reference
-.claude/commands/
-  clone-website.md  # Thin Claude Code bridge
-AGENTS.md           # Agent instructions (single source of truth)
-CLAUDE.md           # Claude Code config (imports AGENTS.md)
-```
-
-## Commands
-
-```bash
-npm run dev    # Start dev server
-npm run build  # Production build
-npm run lint   # ESLint check
-npm run typecheck # TypeScript check
-npm run check  # Run lint + typecheck + build
-```
-
-### If using docker
-
-```bash
-docker compose up app --build # build and run the app
-docker compose up dev --build # run the app in dev mode on port 3001
-```
-
-## Agent Support
-
-The project keeps one portable Agent Skill at `.agents/skills/clone-website/`. Codex, Cursor, and OpenCode read it directly. Claude Code uses the small command bridge at `.claude/commands/clone-website.md` so `/clone-website` and its arguments continue to work without exposing a duplicate skill to the other agents.
-
-## Star History
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JCodesMore/ai-website-cloner-template/charts/star-history-dark.svg" />
-  <img alt="Star History Chart" src="https://raw.githubusercontent.com/JCodesMore/ai-website-cloner-template/charts/star-history.svg" />
-</picture>
-
-## License
-
-MIT
+4. **Verify lint, typecheck, and production build**
+   ```bash
+   npm run check
+   ```
