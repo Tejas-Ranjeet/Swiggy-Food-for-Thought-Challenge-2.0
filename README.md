@@ -10,7 +10,7 @@ Built for the **Swiggy Food for Thought Challenge 2.0**, **Swiggy Campus: MealLo
 
 ## The Problem
 
-![Swiggy Campus MealLoop — Campus Insight Overview](docs/assets/campus-insight-overview.jpg)
+![Swiggy Campus MealLoop — Interactive Walkthrough](docs/assets/mealloop-demo.gif)
 
 College students make disconnected decisions around affordability, hostel mess schedules, group coordination, and campus-gate delivery timing.
 
