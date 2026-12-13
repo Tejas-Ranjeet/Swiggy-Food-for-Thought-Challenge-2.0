@@ -8,9 +8,23 @@ Built for the **Swiggy Food for Thought Challenge 2.0**, **Swiggy Campus: MealLo
 
 ---
 
-## The Problem
+## Pitch Deck Slides
 
-![Swiggy Campus MealLoop — Interactive Walkthrough](docs/assets/mealloop-demo.gif)
+| Cover | 01 · Campus Insight |
+| :---: | :---: |
+| ![Cover Slide](docs/assets/slides/slide-1.png) | ![Slide 1 — Campus Insight](docs/assets/slides/slide-2.png) |
+
+| 02 · Proposed Solution | 03 · User Journey & MCP |
+| :---: | :---: |
+| ![Slide 2 — Proposed Solution](docs/assets/slides/slide-3.png) | ![Slide 3 — User Journey & MCP](docs/assets/slides/slide-4.png) |
+
+| 04 · Business Impact | 05 · Execution Plan |
+| :---: | :---: |
+| ![Slide 4 — Business Impact](docs/assets/slides/slide-5.png) | ![Slide 5 — Execution Plan](docs/assets/slides/slide-6.png) |
+
+---
+
+## The Problem
 
 College students make disconnected decisions around affordability, hostel mess schedules, group coordination, and campus-gate delivery timing.
 
